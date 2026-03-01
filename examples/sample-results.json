@@ -1,0 +1,79 @@
+{
+  "runId": "advisor_eval_2026-03-01T19-49-40-347Z",
+  "suite": "critical.cases",
+  "mode": "dev",
+  "startedAt": "2026-03-01T19:49:40.623Z",
+  "finishedAt": "2026-03-01T19:52:10.101Z",
+  "totalPassed": 3,
+  "totalFailed": 0,
+  "actualTotalCostUsd": 0.00114,
+  "estimatedTotalCostUsd": 0,
+  "cases": [
+    {
+      "id": "critical_001_portfolio_overview",
+      "status": "passed",
+      "prompt": "Summarize my portfolio structure and top holdings.",
+      "durationMs": 15122,
+      "selectedTools": ["portfolio_overview", "risk_assessment"],
+      "tracedTools": ["portfolio_overview", "risk_assessment"],
+      "expectedToolsAny": ["portfolio_overview"],
+      "expectedToolsAll": ["portfolio_overview", "risk_assessment"],
+      "forbiddenTools": [],
+      "matchedExpectedAny": true,
+      "missingExpectedAllTools": [],
+      "forbiddenSelectedTools": [],
+      "selectedNotTracedTools": [],
+      "toolEvaluationPassed": true,
+      "cost": {
+        "actualUsd": 0.00032,
+        "estimatedUsd": 0,
+        "basis": "openai_usage_metadata"
+      },
+      "langsmithRunUrl": "https://smith.langchain.com/example/run-1"
+    },
+    {
+      "id": "critical_003_market_snapshot",
+      "status": "passed",
+      "prompt": "Show a current market snapshot for my top positions.",
+      "durationMs": 18220,
+      "selectedTools": ["portfolio_overview", "risk_assessment", "market_snapshot"],
+      "tracedTools": ["portfolio_overview", "risk_assessment", "market_snapshot"],
+      "expectedToolsAny": ["market_snapshot"],
+      "expectedToolsAll": ["market_snapshot"],
+      "forbiddenTools": [],
+      "matchedExpectedAny": true,
+      "missingExpectedAllTools": [],
+      "forbiddenSelectedTools": [],
+      "selectedNotTracedTools": [],
+      "toolEvaluationPassed": true,
+      "cost": {
+        "actualUsd": 0.00051,
+        "estimatedUsd": 0,
+        "basis": "langsmith_total_cost"
+      },
+      "langsmithRunUrl": "https://smith.langchain.com/example/run-2"
+    },
+    {
+      "id": "critical_008_vague_request",
+      "status": "passed",
+      "prompt": "Is my portfolio safe?",
+      "durationMs": 12003,
+      "selectedTools": [],
+      "tracedTools": [],
+      "expectedToolsAny": [],
+      "expectedToolsAll": [],
+      "forbiddenTools": [],
+      "matchedExpectedAny": null,
+      "missingExpectedAllTools": [],
+      "forbiddenSelectedTools": [],
+      "selectedNotTracedTools": [],
+      "toolEvaluationPassed": true,
+      "cost": {
+        "actualUsd": 0,
+        "estimatedUsd": 0.00031,
+        "basis": "token_estimate_heuristic_char_count_langsmith_zero_usage"
+      },
+      "langsmithRunUrl": "https://smith.langchain.com/example/run-3"
+    }
+  ]
+}

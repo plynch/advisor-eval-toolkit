@@ -1,0 +1,19 @@
+{
+  "name": "advisor-eval-toolkit",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Portable contracts and validation tooling for AI advisor eval artifacts.",
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate-results.mjs",
+    "validate:sample": "node scripts/validate-results.mjs examples/sample-results.json"
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "evals",
+    "langsmith",
+    "quality"
+  ],
+  "license": "MIT"
+}
